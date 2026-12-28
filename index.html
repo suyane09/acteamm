@@ -127,7 +127,7 @@ blockquote cite{display:block;font:500 14px 'Manrope',sans-serif;color:var(--mut
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:16px;align-items:stretch}
 .pc{background:var(--bg3);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;display:flex;flex-direction:column;position:relative}
 .pc h3{font-size:22px;margin-bottom:4px;letter-spacing:-.02em}
-.pc .pr{font:700 clamp(46px,5vw,58px)/1 'Barlow Condensed',sans-serif;margin:16px 0 4px}.pc .pr small{font-size:22px;margin-right:4px;color:var(--mut)}
+.pc{container-type:inline-size}.pc .pr{white-space:nowrap;font:700 min(54px,19cqi)/1 'Barlow Condensed',sans-serif;margin:16px 0 4px}.pc .pr small{font-size:22px;margin-right:4px;color:var(--mut)}
 .pc .pm{color:var(--mut);font-size:14px;margin-bottom:18px;min-height:2.6em}
 .pc ul{list-style:none;padding:0;font-size:15px;color:#cbc8be;margin-bottom:24px;flex:1}
 .pc li{padding:9px 0;border-top:1px solid var(--line)}
@@ -341,10 +341,10 @@ header{animation:up .8s both}
 <h2>Escolha seu plano</h2>
 <p class="sub">Quanto maior o compromisso, menor o valor por mês.</p>
 <div class="plans">
-<div class="pc"><h3>Mensal</h3><div class="pr"><small>R$</small>200</div><div class="pm">por mês</div><ul><li>Protocolo individualizado</li><li>Acompanhamento online</li><li>Para começar sem amarras</li></ul><a class="btn" href="#aplicar" data-plan="Mensal - R$ 200,00">Quero o mensal</a></div>
-<div class="pc"><h3>Trimestral</h3><div class="pr"><small>R$</small>500</div><div class="pm">3 meses · equivale a R$ 166,67/mês</div><ul><li>Protocolo individualizado</li><li>Tempo para ver a evolução</li><li>Ajustes ao longo do ciclo</li></ul><a class="btn" href="#aplicar" data-plan="Trimestral - R$ 500,00">Quero o trimestral</a></div>
-<div class="pc hot"><span class="off">15% OFF</span><h3>Semestral</h3><div class="pr"><small>R$</small>900</div><div class="pm">6 meses · equivale a R$ 150/mês</div><ul><li>Protocolo individualizado</li><li>Tempo ideal para transformar o físico</li><li>Ajustes ao longo do ciclo</li></ul><a class="btn" href="#aplicar" data-plan="Semestral - R$ 900,00 (15% off)">Quero o semestral</a></div>
-<div class="pc"><span class="off">15% OFF</span><h3>Anual</h3><div class="pr"><small>R$</small>1.600</div><div class="pm">12 meses · equivale a R$ 133,33/mês</div><ul><li>Protocolo individualizado</li><li>Menor valor por mês</li><li>Um ano inteiro de evolução</li></ul><a class="btn" href="#aplicar" data-plan="Anual - R$ 1.600,00 (15% off)">Quero o anual</a></div>
+<div class="pc"><h3>Mensal</h3><div class="pr"><small>R$</small>249,90</div><div class="pm">por mês</div><ul><li>Protocolo individualizado</li><li>Acompanhamento online</li><li>Para começar sem amarras</li></ul><a class="btn" href="#aplicar" data-plan="Mensal - R$ 249,90">Quero o mensal</a></div>
+<div class="pc"><h3>Trimestral</h3><div class="pr"><small>R$</small>599,90</div><div class="pm">3 meses · equivale a R$ 199,97/mês</div><ul><li>Protocolo individualizado</li><li>Tempo para ver a evolução</li><li>Ajustes ao longo do ciclo</li></ul><a class="btn" href="#aplicar" data-plan="Trimestral - R$ 599,90">Quero o trimestral</a></div>
+<div class="pc hot"><h3>Semestral</h3><div class="pr"><small>R$</small>1.049,90</div><div class="pm">6 meses · equivale a R$ 174,98/mês</div><ul><li>Protocolo individualizado</li><li>Tempo ideal para transformar o físico</li><li>Ajustes ao longo do ciclo</li></ul><a class="btn" href="#aplicar" data-plan="Semestral - R$ 1.049,90">Quero o semestral</a></div>
+<div class="pc"><h3>Anual</h3><div class="pr"><small>R$</small>1.999,90</div><div class="pm">12 meses · equivale a R$ 166,66/mês</div><ul><li>Protocolo individualizado</li><li>Menor valor por mês</li><li>Um ano inteiro de evolução</li></ul><a class="btn" href="#aplicar" data-plan="Anual - R$ 1.999,90">Quero o anual</a></div>
 </div></div></section>
 
 <section class="ap" id="aplicar"><div class="w">
@@ -369,10 +369,10 @@ header{animation:up .8s both}
 <div class="q" data-k="Peso, altura e idade"><label for="f6">Qual é o seu peso, altura e idade atuais?</label><div class="h">Ex.: 70 kg, 1,72 m, 28 anos.</div><input id="f6" type="text"></div>
 <div class="q" data-k="Expectativa e resultado desejado"><label for="f7">O que você espera do acompanhamento da ACTEAM e qual resultado gostaria de alcançar nos próximos meses?</label><textarea id="f7"></textarea></div>
 <div class="q" data-k="Plano escolhido"><fieldset><legend>Qual dos planos disponíveis deseja contratar?</legend>
-<label class="opt"><input type="radio" name="plano" value="Mensal - R$ 200,00">Mensal<small>R$ 200,00</small></label>
-<label class="opt"><input type="radio" name="plano" value="Trimestral - R$ 500,00">Trimestral<small>R$ 500,00</small></label>
-<label class="opt"><input type="radio" name="plano" value="Semestral - R$ 900,00 (15% off)">Semestral<small>R$ 900,00 · 15% off</small></label>
-<label class="opt"><input type="radio" name="plano" value="Anual - R$ 1.600,00 (15% off)">Anual<small>R$ 1.600,00 · 15% off</small></label></fieldset></div>
+<label class="opt"><input type="radio" name="plano" value="Mensal - R$ 249,90">Mensal<small>R$ 249,90</small></label>
+<label class="opt"><input type="radio" name="plano" value="Trimestral - R$ 599,90">Trimestral<small>R$ 599,90</small></label>
+<label class="opt"><input type="radio" name="plano" value="Semestral - R$ 1.049,90">Semestral<small>R$ 1.049,90</small></label>
+<label class="opt"><input type="radio" name="plano" value="Anual - R$ 1.999,90">Anual<small>R$ 1.999,90</small></label></fieldset></div>
 </div>
 <div class="err" id="er" role="alert"></div>
 <div class="nav"><button type="button" class="back" id="bk" hidden>Voltar</button><button type="button" class="btn" id="nx" style="margin-left:auto">Próxima</button></div>
